@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "365057037888",
+    "project_id": "se-lab5-1412f",
+    "storage_bucket": "se-lab5-1412f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365057037888:android:6892d1afd9ba0cac7831a5",
+        "android_client_info": {
+          "package_name": "com.example.listycity"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAE5-xQwH40o4pJlX1nS2PYYZVGqO1seF8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
